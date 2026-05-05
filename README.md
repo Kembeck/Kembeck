@@ -1,5 +1,7 @@
-## Hi there 👋
-
+## Un poco de mi 👋
+Me gusta conocer nuevas tecnologias.
+Me interesa la ciberseguridad y la IA
+Soy estudiante de La Universidad del Valle de Guatemala 
 <!--
 **Kembeck/Kembeck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
